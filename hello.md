@@ -1,1 +1,0 @@
- # Ich lerne, Git zu benutzen
